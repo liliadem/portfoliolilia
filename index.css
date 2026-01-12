@@ -1,0 +1,90 @@
+/* --- RESET & BASES --- */
+* {
+    margin: 0;   /* Supprime les marges par défaut des navigateurs */
+    padding: 0;  /* Supprime les espacements internes par défaut */
+    box-sizing: border-box; /* Calcule la taille des éléments en incluant les bordures */
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6; /* Améliore la lisibilité en espaçant les lignes */
+    color: #333;      /* Couleur du texte gris foncé */
+}
+
+/* --- NAVIGATION --- */
+nav {
+    display: flex;             /* Active le mode Flexbox (alignement facile) */
+    justify-content: space-between; /* Espace le logo à gauche et le menu à droite */
+    align-items: center;       /* Aligne verticalement au centre */
+    padding: 20px 10%;
+    background: #2c3e50;       /* Couleur bleu foncé "pro" */
+    color: white;
+    position: fixed;           /* Le menu reste bloqué en haut au scroll */
+    width: 100%;
+    top: 0;
+    z-index: 1000;             /* S'assure que le menu passe par-dessus tout */
+}
+
+nav ul {
+    display: flex;             /* Aligne les éléments du menu côte à côte */
+    list-style: none;          /* Supprime les puces des listes <li> */
+}
+
+nav ul li {
+    margin-left: 20px;         /* Espace entre chaque lien du menu */
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;     /* Supprime le soulignement des liens */
+}
+
+/* --- SECTIONS --- */
+section {
+    padding: 100px 10% 60px;   /* 100px en haut pour ne pas être caché par le menu fixe */
+    min-height: 400px;         /* Donne une hauteur minimum pour aérer */
+}
+
+/* Style pour l'accueil (fond bleu) */
+.hero {
+    background: #3498db;
+    color: white;
+    text-align: center;
+    padding-top: 150px;
+}
+
+/* Style du bouton */
+.btn {
+    display: inline-block;
+    background: white;
+    color: #3498db;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;        /* Arrondit les coins */
+    margin-top: 20px;
+}
+
+/* --- GRILLE DE PROJETS --- */
+.grille-projets {
+    display: grid;             /* Active le mode Grille */
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); /* Crée des colonnes automatiques */
+    gap: 20px;                 /* Espace entre les cartes de projets */
+}
+
+.projet {
+    border: 1px solid #ddd;
+    padding: 20px;
+    border-radius: 8px;
+    transition: 0.3s;          /* Animation fluide quand on passe la souris */
+}
+
+.projet:hover {
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1); /* Petit effet d'ombre au survol */
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #2c3e50;
+    color: white;
+}
